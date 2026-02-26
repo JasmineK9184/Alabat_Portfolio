@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Jasmine Alabat | Personal Portfolio</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#2b8cee",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#101922",
+                    },
+                    fontFamily: {
+                        "display": ["Inter"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 selection:bg-primary/30">
+<div class="relative flex min-h-screen flex-col overflow-x-hidden">
+<header class="fixed top-0 left-0 right-0 z-50 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-md border-b border-slate-200 dark:border-slate-800">
+<div class="max-w-5xl mx-auto px-6 h-20 flex items-center justify-between md:justify-end">
+<div class="md:hidden w-6"></div>
+<!-- header logo/name removed -->
+<nav class="hidden md:flex items-center gap-10">
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#home">Home</a>
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#about">About</a>
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#projects">Projects</a>
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#contact">Contact</a>
+
+</nav>
+<button class="md:hidden p-2">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</header>
+<main class="flex-1 mt-20">
+<section class="max-w-5xl mx-auto px-6 py-24 md:py-32 flex flex-col items-center text-center" id="home">
+<div class="mb-8 relative">
+<div class="size-40 rounded-full bg-slate-200 dark:bg-slate-800 border-4 border-white dark:border-slate-900 shadow-xl overflow-hidden">
+<div class="w-full h-full bg-cover bg-center bg-no-repeat" data-alt="Professional portrait of a female student smiling" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuB0S04ex5UcgcA6K82F9i3K9tq9Oic9EH27-A_aD7ntu15N6u4nYwfJ0yNs1ytExHcqqwWyqGmsa0-MltGleg4m7BMTFTnrSOGDOWCF5nDjlw83BckBtHK6ol0Wof3jRrOYamKmaPtQb9tb_EGu6kBvSBDCj3Y7pw3BIrdIH-427HEkTlFdJC74fd4iTID733F9B_3ykNI0MdDxOmKRaGQD_Dc0Jxuqn8egBnqv32vbhfhT-ImebN7ecVxemESNaCmKNZaYKpvEDt7a')">
+</div>
+</div>
+</div>
+<h1 class="text-5xl md:text-7xl font-bold tracking-tight mb-4">Jasmine Alabat</h1>
+<p class="text-xl md:text-2xl text-slate-500 dark:text-slate-400 font-light max-w-2xl">
+                    BSIT Student &amp; Aspiring Developer crafting clean, user-centered digital experiences.
+                </p>
+<div class="mt-10 flex gap-4">
+
+</div>
+</section>
+<section class="bg-white dark:bg-slate-900/50 py-24" id="about">
+<div class="max-w-3xl mx-auto px-6">
+<div class="flex items-center gap-2 text-primary mb-4">
+<span class="h-px w-8 bg-primary"></span>
+<span class="text-sm font-bold uppercase tracking-widest">About Me</span>
+</div>
+<h2 class="text-3xl font-bold mb-6">Building bridges between technology and people.</h2>
+<p class="text-lg text-slate-600 dark:text-slate-400 leading-relaxed mb-6">
+                        I am a passionate BSIT student focused on creating clean, functional, and user-centered digital experiences. I believe that great design is not just about how it looks, but how it works and solves problems for real people.
+                    </p>
+<p class="text-lg text-slate-600 dark:text-slate-400 leading-relaxed">
+                        Currently focusing on modern web technologies like React, Tailwind CSS, and exploring the vast world of backend development. I value simplicity and efficiency in every project I undertake.
+                    </p>
+</div>
+</section>
+<section class="max-w-5xl mx-auto px-6 py-24" id="projects">
+<div class="flex items-center justify-between mb-12">
+<div>
+<div class="flex items-center gap-2 text-primary mb-4">
+<span class="h-px w-8 bg-primary"></span>
+<span class="text-sm font-bold uppercase tracking-widest">Selected Works</span>
+</div>
+<h2 class="text-3xl font-bold">Latest Projects</h2>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+<div class="group cursor-pointer">
+<div class="aspect-video bg-slate-200 dark:bg-slate-800 rounded-xl mb-4 overflow-hidden">
+<div class="w-full h-full bg-cover bg-center transition-transform duration-500 group-hover:scale-105" data-alt="Minimalist dashboard UI design with blue accents" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAB4kivJeQUnhjo80IeUzGpd52zVWKh1Rf627sWEZM4b0YS1cPJdqI7fc5Txuao2byznf5RqgKT_jP_rr8NQiAkgD0Ed_Cfuk5IehzWUADPJsN3sOn9HVZPidprNaeKnEEIgtxBEO3kh9EN7Ss1S-nFITwSZwI99s4_OB0sfv-SmiQlA2VuIzs-8xeXh8e1QZHG_28IMGMX66NlKPCxK9awTIWT3fwktig0jvuc0aHbxnJzZtiTYeYLyx6HprPSdQlXHZhrsO7R3NnE')">
+</div>
+</div>
+<h3 class="text-xl font-bold group-hover:text-primary transition-colors">Inventory System</h3>
+<p class="text-slate-500 dark:text-slate-400">A clean management dashboard for small businesses.</p>
+</div>
+<div class="group cursor-pointer">
+<div class="aspect-video bg-slate-200 dark:bg-slate-800 rounded-xl mb-4 overflow-hidden">
+<div class="w-full h-full bg-cover bg-center transition-transform duration-500 group-hover:scale-105" data-alt="Clean mobile app landing page illustration" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDPbJ8ZWGEBP39OYJs87Jpkvr3yUJwrcDcHVSYTfSyTQ8vV-U3hl4vAgx_8rwjbDyFsdDiG6Qtho9e7pL49o9iTjQ7AoraJkcmtT-XNCcWjPAxXqDmPG3w12afPs6Qp3q-Kr4AfNQAWaXipDqyK3QWOfDaae6zqRmoegXqS3KzXvH-yyua-DORyiuxRyHVSYoo9nCx-ipI-dPWbk9kYHDXPbU1NseSpF6DA_IfivzEOoTzRLVDrxPw6FDv1YaAShOZ8zRglJHUK1awn')">
+</div>
+</div>
+<h3 class="text-xl font-bold group-hover:text-primary transition-colors">Portfolio Template</h3>
+<p class="text-slate-500 dark:text-slate-400">Minimalist portfolio design for creative students.</p>
+</div>
+</div>
+</section>
+<section class="bg-primary/5 dark:bg-primary/10 py-24" id="contact">
+<div class="max-w-3xl mx-auto px-6 text-center">
+<h2 class="text-4xl font-bold mb-6">Let's work together</h2>
+<p class="text-lg text-slate-600 dark:text-slate-400 mb-10">
+                        I'm currently looking for internship opportunities and freelance projects. Whether you have a question or just want to say hi, I'll try my best to get back to you!
+                    </p>
+<a class="inline-flex items-center gap-3 bg-primary text-white px-8 py-4 rounded-xl font-bold text-lg hover:shadow-lg hover:shadow-primary/30 transition-all" href="mailto:hello@jasminealabat.com">
+<span class="material-symbols-outlined">mail</span>
+                        Say Hello
+                    </a>
+<div class="mt-16 flex justify-center gap-8">
+<a class="text-slate-400 hover:text-primary transition-colors" href="#">LinkedIn</a>
+<a class="text-slate-400 hover:text-primary transition-colors" href="#">GitHub</a>
+<a class="text-slate-400 hover:text-primary transition-colors" href="#">Dribbble</a>
+</div>
+</div>
+</section>
+</main>
+<footer class="py-10 border-t border-slate-200 dark:border-slate-800">
+<div class="max-w-5xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-4 text-slate-500 text-sm">
+<p>© 2024 Jasmine Alabat. All rights reserved.</p>
+<div class="flex gap-6">
+<a class="hover:text-primary" href="#">Privacy Policy</a>
+<a class="hover:text-primary" href="#">Terms of Service</a>
+</div>
+</div>
+</footer>
+</div>
+<script src="script.js"></script>
+</body></html>
